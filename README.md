@@ -6,11 +6,11 @@ A fully responsive Invoice Management Application built with **React + Vite**. S
 
 ## Live Demo
 
-> 
+> https://invoice-web-app-lime.vercel.app/
 
 ## GitHub Repository
 
-> 
+> https://github.com/Realdiamond/invoice-web-app.git
 
 ---
 

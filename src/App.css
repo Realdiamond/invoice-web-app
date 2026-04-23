@@ -2001,10 +2001,9 @@
     grid-area: priceInput;
   }
 
-  .edit-items__total-value {
+  .edit-items__row .edit-items__total-value{
     grid-area: totalValue;
     text-align: left;
-    padding-left: 0.25rem;
     align-self: center;
   }
 
